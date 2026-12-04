@@ -1,0 +1,10 @@
+*.pyc
+__pycache__/
+.venv/
+.env
+.code-crawler/
+app.build/
+app.dist
+app.onefile-build/
+app.bin
+app.exe
